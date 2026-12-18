@@ -1,4 +1,7 @@
 # TEXTMIND 🤖
+# TEXTMIND – AI PDF Chatbot
+
+🌐 **Live Website:** [Open TEXTMIND](https://textmind-ai-dimxcexfmytsyuckt4e5ab.streamlit.app/)
 
 ### AI-Powered PDF Chatbot and Document Intelligence
 
